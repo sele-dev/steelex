@@ -51,9 +51,8 @@ mix deps.get \
 mix test
 ```
 
-## Related Projects
+## References
 - [Steel Scheme](https://github.com/mattwparas/steel) - Embedded, extensible Scheme dialect built in Rust
-- [steel_ex_mcp](https://github.com/sele-dev/steel_ex_mcp) - MCP server providing Steel Scheme tools
 
 ## License
 Licensed under the Mozilla Public License 2.0 (MPL-2.0).
